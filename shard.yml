@@ -1,0 +1,10 @@
+name: ara3598
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Photo Projects & Storytelling Print Planner — plans printing project frames: megapixels needed, paper area, long-edge pixels and aspect ratio (ARA 3598, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3598:
+    main: src/main.cr
