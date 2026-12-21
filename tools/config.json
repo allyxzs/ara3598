@@ -1,0 +1,33 @@
+{
+ "n": 3598,
+ "name": "Photo Projects & Storytelling Print Planner",
+ "function": "plans printing project frames: megapixels needed, paper area, long-edge pixels and aspect ratio",
+ "palette": "#c084fc",
+ "layout": "bench",
+ "port": 35980,
+ "defaults": [
+  30.0,
+  20.0,
+  300.0,
+  5.0
+ ],
+ "result": [
+  8.37,
+  0.3,
+  3543.31,
+  1.5
+ ],
+ "inputs": [
+  "Print width (cm)",
+  "Print height (cm)",
+  "Resolution (DPI)",
+  "Copies"
+ ],
+ "outputs": [
+  "Megapixels needed",
+  "Paper area, all copies (m2)",
+  "Long-edge pixels",
+  "Aspect ratio (w/h)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"22\" width=\"40\" height=\"52\" rx=\"5\" fill=\"#c084fc\"/><rect x=\"64\" y=\"40\" width=\"40\" height=\"52\" rx=\"5\" fill=\"#c084fc\" opacity=\".65\"/><path d=\"M24 96 H96\" stroke=\"#c084fc\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
